@@ -1,18 +1,18 @@
 <div align="center"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/><a href="https://github.com/H4ckWageKing">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=58&duration=3500&pause=1500&color=FF1744&center=true&vCenter=true&width=900&height=90&lines=H4ckWageKing;SOFTWARE+DEVELOPER;BUILDING+THE+FUTURE" width="100%" alt="H4ckWageKing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=58&duration=3500&pause=1500&color=FF1744&center=true&vCenter=true&width=900&height=90&lines=Mr.HACKER;SOFTWARE+DEVELOPER;BUILDING+THE+FUTURE" width="100%" alt="H4ckWageKing"/>
 </a><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1200&color=00D9FF&center=true&vCenter=true&width=850&height=40&lines=WEB+DEVELOPER+%7C+SOFTWARE+DEVELOPER;FULL+STACK+DEVELOPMENT;LEARN+%E2%80%A2+BUILD+%E2%80%A2+INNOVATE" width="100%" alt="Developer subtitle"/><br /><br />
 
 <a href="https://github.com/H4ckWageKing">
-<img src="https://img.shields.io/badge/GITHUB-H4ckWageKing-05070D?style=for-the-badge&logo=github&logoColor=FF1744"/>
+<img src="https://img.shields.io/badge/GITHUB-Mr.HACKER-05070D?style=for-the-badge&logo=github&logoColor=FF1744"/>
 </a>
 <a href="https://youtube.com/@h4ck_wage_king">
-<img src="https://img.shields.io/badge/YOUTUBE-H4CK_WAGE_KING-05070D?style=for-the-badge&logo=youtube&logoColor=FF0000"/>
+<img src="https://img.shields.io/badge/YOUTUBE-Mr.HACKER-05070D?style=for-the-badge&logo=youtube&logoColor=FF0000"/>
 </a>
 <a href="https://www.tiktok.com/@hack_wage_king">
-<img src="https://img.shields.io/badge/TIKTOK-HACK_WAGE_KING-05070D?style=for-the-badge&logo=tiktok&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/TIKTOK-Mr.HACKER-05070D?style=for-the-badge&logo=tiktok&logoColor=00D9FF"/>
 </a><br /><br />
 
-<img src="https://komarev.com/ghpvc/?username=H4ckWageKing&label=PROFILE+VIEWS&color=FF1744&style=for-the-badge" alt="Profile views"/><br /><br />
+<img src="https://komarev.com/ghpvc/?username=Mr.HACKER&label=PROFILE+VIEWS&color=FF1744&style=for-the-badge" alt="Profile views"/><br /><br />
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/></div>👨‍💻 EXECUTIVE DEVELOPER PROFILE
 
@@ -20,14 +20,14 @@
 
 Engineering Ideas Into Digital Experiences.
 
-</div>I am H4ckWageKing, a developer from Sri Lanka 🇱🇰, passionate about programming, software development, modern technologies, and building digital experiences.
+</div>I am Mr.HACKER, a developer from Sri Lanka 🇱🇰, passionate about programming, software development, modern technologies, and building digital experiences.
 
 My journey is focused on mastering programming languages, exploring modern frameworks, developing useful applications, and continuously improving my technical skills.
 
 My ultimate ambition is to become a professional Full Stack Web Developer.
 
 developer:
-  name: H4ckWageKing
+  name: Mr.HACKER
   country: Sri Lanka
   roles:
     - Web Developer
@@ -191,11 +191,11 @@ All public projects and development experiments can be explored through my GitHu
 
 <div align="center">PROFILE OVERVIEW
 
-<a href="https://github.com/H4ckWageKing">
+<a href="https://github.com/Mr.HACKER">
 <img src="https://img.shields.io/github/followers/H4ckWageKing?style=for-the-badge&logo=github&label=FOLLOWERS&color=FF1744"/>
 </a><a href="https://github.com/H4ckWageKing?tab=repositories">
 <img src="https://img.shields.io/github/repos/H4ckWageKing?style=for-the-badge&logo=github&label=PUBLIC%20REPOSITORIES&color=00D9FF"/>
-</a><a href="https://github.com/H4ckWageKing">
+</a><a href="https://github.com/Mr.HACKER">
 <img src="https://img.shields.io/github/stars/H4ckWageKing?style=for-the-badge&logo=github&label=STARS&color=FF1744"/>
 </a><br /><br />
 
@@ -260,7 +260,7 @@ LOCATION : SRI LANKA 🇱🇰
 <div align="center">THINK DIFFERENT. CODE SMARTER. BUILD BETTER.
 
 const developer = {
-    name: "H4ckWageKing",
+    name: "Mr.HACKER",
     country: "Sri Lanka",
     passion: "Software Development",
     goal: "Full Stack Developer",
@@ -282,6 +282,6 @@ console.log("The Journey Continues.");
 
 LEARN. BUILD. IMPROVE. REPEAT.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>© 2026 H4ckWageKing | SRI LANKA 🇱🇰
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>© 2026 Mr.HACKER | SRI LANKA 🇱🇰
 
 </div>
